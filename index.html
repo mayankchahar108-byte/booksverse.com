@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090817">
+  <title>BOOKVERSE — The World in Every Book</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="logo">✦</span><span>BOOKVERSE<small>The World in Every Book</small></span></a>
+  <nav><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="#about">About</a></nav>
+  <button id="themeBtn" class="outline">Light mode</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">A UNIVERSE OF KNOWLEDGE</div>
+    <h1>Every book opens<br><span>a new universe.</span></h1>
+    <p>Explore stories, ideas and knowledge from around the world.</p>
+    <div class="search"><input id="searchInput" placeholder="Search books, authors or topics…"><button id="searchBtn">Search</button></div>
+    <div class="stats"><div><b>01</b><small>Discover books</small></div><div><b>02</b><small>Read online</small></div><div><b>∞</b><small>Explore ideas</small></div></div>
+  </section>
+  <section id="discover" class="section">
+    <div class="section-head"><div><div class="eyebrow">YOUR NEXT DISCOVERY</div><h2>Featured shelves</h2></div><span class="muted">Curated for curious minds</span></div>
+    <div class="cards" id="bookCards">
+      <article class="book"><div class="cover purple">THE<br>SCIENCE<br>OF IDEAS</div><h3>Science & Discovery</h3><p>Explore how the world works.</p><span class="tag">Featured shelf</span></article>
+      <article class="book"><div class="cover blue">MATH<br>WITHOUT<br>LIMITS</div><h3>Mathematics</h3><p>Patterns, logic and problem solving.</p><span class="tag">Popular shelf</span></article>
+      <article class="book"><div class="cover gold">STORIES<br>THAT<br>TRAVEL</div><h3>Literature</h3><p>Stories across cultures and time.</p><span class="tag">Editor's choice</span></article>
+    </div>
+  </section>
+  <section id="categories" class="section"><div class="eyebrow">BROWSE BY INTEREST</div><h2>Explore categories</h2><div class="chips"><span>Science & Technology</span><span>Mathematics</span><span>History</span><span>Biography</span><span>Fiction</span><span>Education</span><span>Literature</span></div></section>
+  <section id="about" class="section about"><div><div class="eyebrow">ABOUT BOOKVERSE</div><h2>Knowledge belongs<br>to everyone.</h2></div><p>BOOKVERSE is a digital library concept for discovering and reading approved books online. This starter project contains the front-end foundation. Connect a secure backend before accepting real users or uploads.</p></section>
+</main>
+<footer>© 2026 BOOKVERSE <span>Made with curiosity.</span></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
