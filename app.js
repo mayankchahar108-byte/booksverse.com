@@ -239,7 +239,7 @@
                     try {
                         const { data, error } = await db
                             .storage
-                            .from("book-pdfS")
+                            .from("book-pdfs")
                             .createSignedUrl(book.pdf_path, 3600);
 
                         if (error) throw error;
